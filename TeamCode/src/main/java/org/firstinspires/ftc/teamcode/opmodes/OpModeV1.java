@@ -14,7 +14,7 @@ import org.firstinspires.ftc.teamcode.mechanisms.Shooter;
 
 @TeleOp
 
-public class OpModeV1 extends OpMode{
+public class OpModeV1 extends OpMode {
 
     //Our classes
     private Drivetrain drivetrain = new Drivetrain();
@@ -29,12 +29,31 @@ public class OpModeV1 extends OpMode{
         intake.init(hardwareMap);
         passthrough.init(hardwareMap);
         shooter.init(hardwareMap);
-        telemetry.addData("Set-up", "Successfully initialized" );
+        telemetry.addData("Set-up", "Successfully initialized");
     }
+
 
     @Override
     public void loop() {
+        //Controlling the passthrough
+        if (gamepad2.a) {
+            passthrough.forwardBelt();
+        } else if (gamepad2.b) {
+            passthrough.reverseBelt();
+        } else{
+            passthrough.stopBelt();
+        }
 
 
+        //Controlling the intake
+        if(gamepad2.right_bumper) {
+            intake.intake();
+        } else if(gamepad2.left_bumper) {
+            intake.reverse();
+        } else{
+            intake.stop();
+        }
+
+        
     }
 }
