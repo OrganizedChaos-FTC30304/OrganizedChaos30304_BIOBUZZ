@@ -21,7 +21,7 @@ public class Drivetrain {
         frontRightMotor = hwMap.get(DcMotor.class, "FrontRightWheel");
         backLeftMotor = hwMap.get(DcMotor.class, "BackLeftWheel");
         backRightMotor = hwMap.get(DcMotor.class, "BackRightWheel");
-        imu = hwMap.get(IMU.class, "IMU");
+        imu = hwMap.get(IMU.class, "imu");
         //Reversing ONLY the left motors:
         frontLeftMotor.setDirection(DcMotor.Direction.REVERSE);
         backLeftMotor.setDirection(DcMotor.Direction.REVERSE);
