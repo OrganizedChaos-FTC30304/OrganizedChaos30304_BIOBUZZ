@@ -18,12 +18,12 @@ public class Passthrough {
     }
 
     public void forwardBelt() {
-        upPassServo.setPower(1.0);
+        upPassServo.setPower(-1.0);
         downPassServo.setPower(-1.0);
     }
 
     public void reverseBelt() {
-        upPassServo.setPower(-1.0);
+        upPassServo.setPower(1.0);
         downPassServo.setPower(1.0);
     }
 
