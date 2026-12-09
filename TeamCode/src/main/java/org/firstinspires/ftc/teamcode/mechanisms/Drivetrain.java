@@ -41,11 +41,9 @@ public class Drivetrain {
 
 
         //Setting up the IMU
-
-
-        //HOPELESSLY---DESPERATELY need to fix this, HELP, fix direction of the control hub after 'LogoFacingDirection:'
+        
         RevHubOrientationOnRobot RevOrientation = new RevHubOrientationOnRobot
-                (RevHubOrientationOnRobot.LogoFacingDirection.UP,
+                (RevHubOrientationOnRobot.LogoFacingDirection.LEFT,
                 RevHubOrientationOnRobot.UsbFacingDirection.UP);
         imu.initialize(new IMU.Parameters(RevOrientation));
     }
